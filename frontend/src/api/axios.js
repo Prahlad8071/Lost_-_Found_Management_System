@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const instance = axios.create({
-    baseURL: 'https://lost-found-management-system-5vu3.onrender.com'
+    baseURL: 'https://lost-found-management-system-5vu3.onrender.com/api'
 });
 
 instance.interceptors.request.use(config => {
